@@ -7,6 +7,8 @@
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-Google-orange)](https://mediapipe.dev/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-API-yellow)](https://huggingface.co/)
 [![University](https://img.shields.io/badge/VIVA%20Institute-BE%20Project-red)](https://www.viva-technology.org/)
+[![Dissertation](https://img.shields.io/badge/📄%20Dissertation-View%20Report-blue)](https://drive.google.com/file/d/1qixV6X7M1hr2DqWzRN52R2tQIgWz4w3o/view?usp=sharing)
+[![Research Paper](https://img.shields.io/badge/📰%20Research%20Paper-IJPREMS%202024-green)](https://www.researchgate.net/publication/379654145)
 
 ---
 
@@ -167,6 +169,9 @@ ni-sparsh/
 ## 📄 Publication
 
 This project was published in **IJPREMS 2024**.
+
+📰 [Read the full paper on ResearchGate](https://www.researchgate.net/publication/379654145)
+📄 [View the full dissertation report](https://drive.google.com/file/d/1qixV6X7M1hr2DqWzRN52R2tQIgWz4w3o/view?usp=sharing)
 
 ---
 
