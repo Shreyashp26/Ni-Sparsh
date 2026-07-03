@@ -20,6 +20,7 @@
 | ![Screenshot 3](assets/Screenshot3.png) | ![Screenshot 4](assets/Screenshot4.png) |
 | ![Screenshot 3](assets/Screenshot5.png) | ![Screenshot 4](assets/Screenshot6.png) |
 | ![Screenshot 3](assets/Screenshot7.png) | ![Screenshot 4](assets/Screenshot8.png) |
+| ![Screenshot 3](assets/Screenshot9.png) |
 
 > *Add your screenshots to the `assets/` folder to display them here.*
 
